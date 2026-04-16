@@ -1,0 +1,1751 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>面向市场需求的北京住房发展战略思考与规划响应研究 · 开题报告</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== RESET & BASE ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;scroll-behavior:smooth}
+body{font-family:'Noto Sans SC',sans-serif;overflow:hidden;height:100vh;width:100vw}
+
+/* ===== DARK THEME (default) ===== */
+:root,[data-theme="dark"]{
+  --bg:#0e0f11;--bg2:#13151a;--surface:#1a1c22;--surface2:#21232b;--surface3:#282b35;
+  --border:#2e3140;--border-light:#3a3e50;
+  --text:#e8e9ed;--text-muted:#9a9caa;--text-faint:#6b6d7a;
+  --primary:#4f89e8;--primary-dim:#3a6bc0;--primary-bg:rgba(79,137,232,0.1);--primary-border:rgba(79,137,232,0.25);
+  --accent:#e8c86a;--accent-dim:#c4a64e;--accent-bg:rgba(232,200,106,0.1);
+  --success:#5aaa6f;--success-bg:rgba(90,170,111,0.1);
+  --warning:#e8884a;--warning-bg:rgba(232,136,74,0.1);
+  --error:#e06a7a;--error-bg:rgba(224,106,122,0.1);
+  --card-shadow:0 4px 24px rgba(0,0,0,0.4);
+  --card-hover-shadow:0 8px 32px rgba(0,0,0,0.5);
+  --slide-gradient:linear-gradient(135deg,#0e0f11 0%,#13151a 50%,#0e0f11 100%);
+  --timeline-track:#1a1c22;
+  --expand-bg:#161820;--expand-border:#2e3140;
+}
+
+/* ===== LIGHT THEME ===== */
+[data-theme="light"]{
+  --bg:#f4f5f7;--bg2:#ecedf0;--surface:#ffffff;--surface2:#f8f8fa;--surface3:#eff0f3;
+  --border:#d8dae0;--border-light:#e2e4ea;
+  --text:#1a1c24;--text-muted:#5c5e6a;--text-faint:#8c8e9a;
+  --primary:#3b6fc2;--primary-dim:#2a5baa;--primary-bg:rgba(59,111,194,0.08);--primary-border:rgba(59,111,194,0.2);
+  --accent:#b8942a;--accent-dim:#9a7c1e;--accent-bg:rgba(184,148,42,0.08);
+  --success:#3d8a54;--success-bg:rgba(61,138,84,0.08);
+  --warning:#c06a2e;--warning-bg:rgba(192,106,46,0.08);
+  --error:#c04858;--error-bg:rgba(192,72,88,0.08);
+  --card-shadow:0 2px 12px rgba(0,0,0,0.08);
+  --card-hover-shadow:0 4px 20px rgba(0,0,0,0.12);
+  --slide-gradient:linear-gradient(135deg,#f4f5f7 0%,#ecedf0 50%,#f4f5f7 100%);
+  --timeline-track:#d8dae0;
+  --expand-bg:#f0f1f4;--expand-border:#d8dae0;
+}
+
+/* ===== TYPOGRAPHY ===== */
+.font-serif{font-family:'Noto Serif SC',serif}
+.font-sans{font-family:'Noto Sans SC',sans-serif}
+
+/* ===== LAYOUT ===== */
+.presentation{position:relative;width:100vw;height:100vh;background:var(--bg);overflow:hidden}
+.slides-container{position:relative;width:100%;height:calc(100vh - 56px);overflow:hidden}
+.slide{position:absolute;top:0;left:0;width:100%;height:100%;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;padding:2.5rem 3rem 1.5rem;opacity:0;pointer-events:none;transition:opacity 0.5s ease,transform 0.5s ease;transform:translateX(60px);overflow-y:auto;overflow-x:hidden;background:var(--slide-gradient);scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+.slide::-webkit-scrollbar{width:6px}
+.slide::-webkit-scrollbar-track{background:transparent}
+.slide::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+.slide.active{opacity:1;pointer-events:auto;transform:translateX(0)}
+.slide.prev{opacity:0;transform:translateX(-60px)}
+.slide-inner{width:100%;max-width:1200px;flex-shrink:0}
+
+/* ===== SLIDE TITLE ===== */
+.slide-tag{display:inline-block;font-size:0.8rem;font-weight:500;color:var(--primary);background:var(--primary-bg);border:1px solid var(--primary-border);padding:0.25rem 0.75rem;border-radius:99px;margin-bottom:0.75rem;letter-spacing:0.05em;text-transform:uppercase}
+.slide-title{font-family:'Noto Serif SC',serif;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:700;color:var(--text);line-height:1.3;margin-bottom:0.5rem}
+.slide-subtitle{font-size:clamp(1rem,1.5vw,1.25rem);color:var(--text-muted);margin-bottom:1.5rem;line-height:1.6}
+.highlight-text{font-family:'Noto Serif SC',serif;font-size:clamp(1.5rem,2.5vw,2.2rem);color:var(--accent);font-weight:600;line-height:1.5;margin:1rem 0}
+.big-quote{font-family:'Noto Serif SC',serif;font-size:clamp(1.6rem,3vw,2.5rem);color:var(--text);font-weight:700;text-align:center;line-height:1.4;margin:1.5rem 0;padding:1rem 2rem;border-left:4px solid var(--accent);background:var(--accent-bg);border-radius:0 8px 8px 0}
+
+/* ===== CARDS & GRID ===== */
+.cards-grid{display:grid;gap:1rem;margin:1rem 0}
+.cards-2{grid-template-columns:repeat(2,1fr)}
+.cards-3{grid-template-columns:repeat(3,1fr)}
+.cards-4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.cards-2,.cards-3,.cards-4{grid-template-columns:1fr}}
+
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.25rem;transition:all 0.3s ease}
+.card:hover{border-color:var(--primary-border);box-shadow:var(--card-hover-shadow)}
+.card-accent{border-left:3px solid var(--primary)}
+.card-gold{border-left:3px solid var(--accent)}
+.card-success{border-left:3px solid var(--success)}
+.card-warning{border-left:3px solid var(--warning)}
+.card-error{border-left:3px solid var(--error)}
+.card h4{font-family:'Noto Serif SC',serif;font-size:1.1rem;color:var(--text);margin-bottom:0.5rem;font-weight:600}
+.card p,.card li{font-size:0.95rem;color:var(--text-muted);line-height:1.6}
+.card-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:0.75rem;font-size:1.2rem}
+.card-number{font-family:'Noto Serif SC',serif;font-size:2rem;font-weight:700;color:var(--primary);line-height:1}
+.card-label{font-size:0.85rem;color:var(--text-faint);margin-top:0.25rem}
+.card-value{font-family:'Noto Serif SC',serif;font-size:1.5rem;font-weight:700;line-height:1.2}
+
+/* ===== EXPANDABLE SECTIONS ===== */
+.expandable{margin:0.75rem 0;border:1px solid var(--expand-border);border-radius:10px;overflow:hidden;background:var(--expand-bg);transition:border-color 0.3s ease}
+.expandable.open{border-color:var(--primary-border)}
+.expand-trigger{width:100%;display:flex;align-items:center;gap:0.75rem;padding:0.85rem 1.1rem;cursor:pointer;background:transparent;border:none;color:var(--text);font-size:1rem;font-family:'Noto Sans SC',sans-serif;text-align:left;transition:background 0.2s ease}
+.expand-trigger:hover{background:var(--primary-bg)}
+.expand-icon{width:24px;height:24px;border-radius:6px;background:var(--primary-bg);border:1px solid var(--primary-border);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all 0.3s ease}
+.expandable.open .expand-icon{background:var(--primary);border-color:var(--primary)}
+.expand-icon svg{width:14px;height:14px;stroke:var(--primary);stroke-width:2;fill:none;transition:transform 0.3s ease}
+.expandable.open .expand-icon svg{transform:rotate(45deg);stroke:#fff}
+.expand-trigger-text{font-weight:500}
+.expand-hint{font-size:0.8rem;color:var(--text-faint);margin-left:auto}
+.expand-content{max-height:0;overflow:hidden;transition:max-height 0.4s cubic-bezier(0.4,0,0.2,1),padding 0.3s ease}
+.expand-content-inner{padding:0 1.1rem 1.1rem;font-size:0.95rem;color:var(--text-muted);line-height:1.7}
+.expand-content-inner ul{padding-left:1.25rem;margin:0.5rem 0}
+.expand-content-inner li{margin:0.35rem 0}
+.expand-content-inner strong{color:var(--text)}
+
+/* ===== IFRAME EMBED ===== */
+.iframe-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:all 0.3s ease;margin:0.5rem 0}
+.iframe-card-header{display:flex;align-items:center;gap:0.75rem;padding:1rem 1.1rem;cursor:pointer;transition:background 0.2s ease}
+.iframe-card-header:hover{background:var(--primary-bg)}
+.iframe-card-icon{width:36px;height:36px;border-radius:8px;background:var(--primary-bg);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.iframe-card-icon svg{width:18px;height:18px;stroke:var(--primary);fill:none;stroke-width:2}
+.iframe-card-info{flex:1;min-width:0}
+.iframe-card-title{font-weight:600;font-size:0.95rem;color:var(--text)}
+.iframe-card-desc{font-size:0.8rem;color:var(--text-faint);margin-top:0.15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.iframe-card-actions{display:flex;align-items:center;gap:0.5rem}
+.iframe-card-link{font-size:0.75rem;color:var(--primary);text-decoration:none;padding:0.3rem 0.6rem;border-radius:6px;border:1px solid var(--primary-border);transition:all 0.2s}
+.iframe-card-link:hover{background:var(--primary-bg)}
+.iframe-card-expand{width:28px;height:28px;border-radius:6px;background:var(--primary-bg);border:1px solid var(--primary-border);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all 0.3s}
+.iframe-card-expand svg{width:14px;height:14px;stroke:var(--primary);fill:none;stroke-width:2;transition:transform 0.3s}
+.iframe-card.open .iframe-card-expand{background:var(--primary)}
+.iframe-card.open .iframe-card-expand svg{stroke:#fff;transform:rotate(45deg)}
+.iframe-card-body{max-height:0;overflow:hidden;transition:max-height 0.4s cubic-bezier(0.4,0,0.2,1)}
+.iframe-card-body iframe{width:100%;height:450px;border:none;border-top:1px solid var(--border)}
+.iframe-card-loading{height:450px;display:flex;align-items:center;justify-content:center;color:var(--text-faint);border-top:1px solid var(--border);background:var(--bg2)}
+.iframe-card-findings{padding:0.75rem 1.1rem;background:var(--surface2);border-top:1px solid var(--border);font-size:0.85rem;color:var(--text-muted);line-height:1.6}
+.iframe-card-findings strong{color:var(--text)}
+
+/* ===== BOTTOM NAVIGATION ===== */
+.nav-bar{position:fixed;bottom:0;left:0;width:100%;height:56px;background:var(--bg2);border-top:1px solid var(--border);display:flex;align-items:center;padding:0 1.5rem;gap:1rem;z-index:100}
+.nav-timeline{flex:1;display:flex;align-items:center;gap:2px;height:100%;padding:0.5rem 0;overflow-x:auto;scrollbar-width:none}
+.nav-timeline::-webkit-scrollbar{display:none}
+.nav-dot{width:100%;min-width:8px;height:6px;border-radius:3px;background:var(--timeline-track);cursor:pointer;transition:all 0.3s ease;flex-shrink:0;position:relative}
+.nav-dot:hover{background:var(--primary-dim);transform:scaleY(1.5)}
+.nav-dot.active{background:var(--primary);transform:scaleY(1.8)}
+.nav-dot.visited{background:var(--primary-dim);opacity:0.5}
+.nav-info{display:flex;align-items:center;gap:0.75rem;flex-shrink:0}
+.nav-page{font-size:0.85rem;color:var(--text-muted);font-weight:500;min-width:60px;text-align:center}
+.nav-btn{width:36px;height:36px;border-radius:8px;border:1px solid var(--border);background:var(--surface);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--text-muted);transition:all 0.2s}
+.nav-btn:hover{border-color:var(--primary);color:var(--primary);background:var(--primary-bg)}
+.nav-btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+.theme-toggle{width:36px;height:36px;border-radius:8px;border:1px solid var(--border);background:var(--surface);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--text-muted);transition:all 0.2s}
+.theme-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.theme-toggle svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+
+/* ===== SVG DIAGRAMS ===== */
+.svg-diagram{width:100%;margin:1rem 0;overflow-x:auto}
+.svg-diagram svg{max-width:100%;height:auto}
+
+/* ===== STAT PILLS ===== */
+.stat-row{display:flex;gap:1rem;flex-wrap:wrap;margin:1rem 0;justify-content:center}
+.stat-pill{display:flex;flex-direction:column;align-items:center;padding:1rem 1.5rem;background:var(--surface);border:1px solid var(--border);border-radius:12px;min-width:160px}
+.stat-pill .stat-val{font-family:'Noto Serif SC',serif;font-size:1.8rem;font-weight:700;color:var(--primary);line-height:1.2}
+.stat-pill .stat-val.gold{color:var(--accent)}
+.stat-pill .stat-val.warn{color:var(--warning)}
+.stat-pill .stat-lbl{font-size:0.8rem;color:var(--text-faint);margin-top:0.25rem;text-align:center}
+
+/* ===== TIMELINE (Gantt-like) ===== */
+.gantt{width:100%;margin:1rem 0}
+.gantt-row{display:flex;align-items:center;gap:0.75rem;margin:0.5rem 0}
+.gantt-label{width:120px;font-size:0.85rem;color:var(--text-muted);text-align:right;flex-shrink:0}
+.gantt-track{flex:1;height:32px;background:var(--surface);border-radius:6px;position:relative;overflow:hidden;border:1px solid var(--border)}
+.gantt-bar{position:absolute;top:4px;bottom:4px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:0.75rem;color:#fff;font-weight:500;transition:all 0.3s ease}
+
+/* ===== EXPERT CARDS ===== */
+.expert-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.25rem;display:flex;flex-direction:column;gap:0.5rem}
+.expert-name{font-family:'Noto Serif SC',serif;font-size:1.15rem;font-weight:600;color:var(--text)}
+.expert-role{font-size:0.85rem;color:var(--primary)}
+.expert-field{font-size:0.8rem;color:var(--text-faint);padding:0.2rem 0.5rem;background:var(--primary-bg);border-radius:4px;display:inline-block;margin-top:0.25rem}
+
+/* ===== NAV MAP ===== */
+.nav-map{display:grid;grid-template-columns:repeat(4,1fr);gap:0.5rem;margin:1rem 0}
+.nav-map-item{padding:0.7rem 0.6rem;border-radius:8px;border:1px solid var(--border);background:var(--surface);cursor:pointer;transition:all 0.3s;text-align:center;font-size:0.8rem;color:var(--text-muted)}
+.nav-map-item:hover{border-color:var(--primary);color:var(--primary);background:var(--primary-bg)}
+.nav-map-item .nm-num{font-family:'Noto Serif SC',serif;font-size:1.1rem;font-weight:700;color:var(--primary);display:block;margin-bottom:0.15rem}
+@media(max-width:900px){.nav-map{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== COVER ===== */
+.cover-wrapper{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;text-align:center;gap:1.5rem}
+.cover-badge{display:inline-flex;align-items:center;gap:0.5rem;padding:0.4rem 1rem;border:1px solid var(--accent);border-radius:99px;font-size:0.8rem;color:var(--accent);letter-spacing:0.1em}
+.cover-title{font-family:'Noto Serif SC',serif;font-size:clamp(2rem,4vw,3.2rem);font-weight:700;color:var(--text);line-height:1.35;max-width:900px}
+.cover-sub{font-size:clamp(1rem,1.5vw,1.2rem);color:var(--text-muted)}
+.cover-org{font-size:0.9rem;color:var(--text-faint);margin-top:0.5rem;letter-spacing:0.15em}
+
+/* ===== FLOW ARROW ===== */
+.flow-row{display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;justify-content:center;margin:1rem 0}
+.flow-box{padding:0.6rem 1rem;background:var(--surface);border:1px solid var(--border);border-radius:8px;font-size:0.9rem;color:var(--text);text-align:center;font-weight:500}
+.flow-box.active-box{border-color:var(--primary);background:var(--primary-bg);color:var(--primary)}
+.flow-box.warn-box{border-color:var(--error);background:var(--error-bg);color:var(--error)}
+.flow-arrow{color:var(--text-faint);font-size:1.2rem}
+
+/* ===== POLICY TIMELINE ===== */
+.policy-tl{position:relative;padding-left:2rem;margin:1rem 0}
+.policy-tl::before{content:'';position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--border)}
+.policy-item{position:relative;margin:1rem 0;padding-left:1rem}
+.policy-item::before{content:'';position:absolute;left:-2rem;top:0.35rem;width:12px;height:12px;border-radius:50%;border:2px solid var(--primary);background:var(--bg)}
+.policy-item.gold-dot::before{border-color:var(--accent)}
+.policy-item h5{font-size:0.95rem;color:var(--text);font-weight:600;margin-bottom:0.2rem}
+.policy-item p{font-size:0.85rem;color:var(--text-muted)}
+
+/* ===== MISC ===== */
+.divider{width:100%;height:1px;background:var(--border);margin:1.25rem 0}
+.section-label{font-size:0.85rem;font-weight:600;color:var(--primary);margin-bottom:0.5rem;display:flex;align-items:center;gap:0.5rem}
+.section-label::after{content:'';flex:1;height:1px;background:var(--border)}
+.badge{display:inline-block;padding:0.15rem 0.5rem;border-radius:4px;font-size:0.75rem;font-weight:500}
+.badge-primary{background:var(--primary-bg);color:var(--primary);border:1px solid var(--primary-border)}
+.badge-accent{background:var(--accent-bg);color:var(--accent)}
+.badge-success{background:var(--success-bg);color:var(--success)}
+.badge-warning{background:var(--warning-bg);color:var(--warning)}
+.badge-error{background:var(--error-bg);color:var(--error)}
+.text-primary{color:var(--primary)}
+.text-accent{color:var(--accent)}
+.text-success{color:var(--success)}
+.text-warning{color:var(--warning)}
+.text-error{color:var(--error)}
+.text-muted{color:var(--text-muted)}
+.text-center{text-align:center}
+.mt-1{margin-top:0.5rem}.mt-2{margin-top:1rem}.mt-3{margin-top:1.5rem}
+.mb-1{margin-bottom:0.5rem}.mb-2{margin-bottom:1rem}
+.flex-center{display:flex;align-items:center;justify-content:center}
+.gap-1{gap:0.5rem}.gap-2{gap:1rem}
+
+/* ===== TOOLS GRID ===== */
+.tools-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0.75rem;margin:1rem 0}
+@media(max-width:900px){.tools-grid{grid-template-columns:1fr}}
+.tool-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1rem;cursor:pointer;transition:all 0.3s}
+.tool-card:hover{border-color:var(--primary-border);transform:translateY(-2px);box-shadow:var(--card-hover-shadow)}
+.tool-card-head{display:flex;align-items:flex-start;gap:0.75rem;margin-bottom:0.5rem}
+.tool-card-num{font-family:'Noto Serif SC',serif;font-size:1.5rem;font-weight:700;color:var(--primary);line-height:1;flex-shrink:0;width:28px}
+.tool-card-title{font-weight:600;font-size:0.95rem;color:var(--text)}
+.tool-card-desc{font-size:0.8rem;color:var(--text-faint);line-height:1.5}
+.tool-card-finding{margin-top:0.5rem;padding:0.5rem 0.75rem;background:var(--primary-bg);border-radius:6px;font-size:0.8rem;color:var(--text-muted);border-left:2px solid var(--primary)}
+
+/* ===== ENDING ===== */
+.ending-wrapper{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;text-align:center;gap:1.5rem}
+.ending-title{font-family:'Noto Serif SC',serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--text)}
+.ending-sub{font-size:1.1rem;color:var(--text-muted);max-width:600px;line-height:1.7}
+
+/* ===== RESEARCH IFRAME GRID ===== */
+.research-iframe-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0.75rem;margin:1rem 0}
+@media(max-width:900px){.research-iframe-grid{grid-template-columns:1fr}}
+
+/* ===== MATRIX TABLE ===== */
+.matrix-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.85rem}
+.matrix-table th{background:var(--surface2);color:var(--text);font-weight:600;padding:0.6rem 0.75rem;text-align:left;border:1px solid var(--border);font-size:0.8rem}
+.matrix-table td{padding:0.5rem 0.75rem;border:1px solid var(--border);color:var(--text-muted);vertical-align:top}
+.matrix-table tr:hover td{background:var(--primary-bg)}
+
+/* transition helpers */
+.fade-in{animation:fadeIn 0.5s ease both}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+
+<div class="presentation" id="app">
+  <div class="slides-container" id="slidesContainer">
+
+    <!-- ==================== SLIDE 1: COVER ==================== -->
+    <div class="slide active" data-slide="0">
+      <div class="slide-inner cover-wrapper">
+        <div class="cover-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          开题报告 · 2026年4月
+        </div>
+        <div class="cover-title">面向市场需求的<br>北京住房发展战略思考<br>与规划响应研究</div>
+        <div class="stat-row">
+          <div class="stat-pill"><span class="stat-val gold">53.3%</span><span class="stat-lbl">改善型需求占比</span></div>
+          <div class="stat-pill"><span class="stat-val">750万</span><span class="stat-lbl">套均总价(元)</span></div>
+          <div class="stat-pill"><span class="stat-val warn">25.8月</span><span class="stat-lbl">新房去化周期</span></div>
+        </div>
+        <div class="cover-org">北京市城市规划设计研究院</div>
+        <!-- Decorative SVG -->
+        <svg width="120" height="4" viewBox="0 0 120 4" style="margin-top:0.5rem"><rect width="40" height="4" rx="2" fill="var(--primary)"/><rect x="44" width="30" height="4" rx="2" fill="var(--accent)" opacity="0.6"/><rect x="78" width="20" height="4" rx="2" fill="var(--text-faint)" opacity="0.3"/></svg>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 2: NAV MAP ==================== -->
+    <div class="slide" data-slide="1">
+      <div class="slide-inner">
+        <div class="slide-tag">演示导览</div>
+        <div class="slide-title">目录与结构导览</div>
+        <div class="slide-subtitle">点击章节可直接跳转至对应页面</div>
+        <div class="nav-map" id="navMap">
+          <div class="nav-map-item" onclick="goSlide(0)"><span class="nm-num">01</span>封面</div>
+          <div class="nav-map-item" onclick="goSlide(2)"><span class="nm-num">03</span>市场结构性变迁</div>
+          <div class="nav-map-item" onclick="goSlide(3)"><span class="nm-num">04</span>政策背景</div>
+          <div class="nav-map-item" onclick="goSlide(4)"><span class="nm-num">05</span>前期研究基础</div>
+          <div class="nav-map-item" onclick="goSlide(5)"><span class="nm-num">06</span>核心问题切入</div>
+          <div class="nav-map-item" onclick="goSlide(6)"><span class="nm-num">07</span>核心立论</div>
+          <div class="nav-map-item" onclick="goSlide(7)"><span class="nm-num">08</span>三个关键难题</div>
+          <div class="nav-map-item" onclick="goSlide(8)"><span class="nm-num">09</span>研究目标总纲</div>
+          <div class="nav-map-item" onclick="goSlide(9)"><span class="nm-num">10</span>子问题一</div>
+          <div class="nav-map-item" onclick="goSlide(10)"><span class="nm-num">11</span>子问题二</div>
+          <div class="nav-map-item" onclick="goSlide(11)"><span class="nm-num">12</span>子问题三</div>
+          <div class="nav-map-item" onclick="goSlide(12)"><span class="nm-num">13</span>研究框架</div>
+          <div class="nav-map-item" onclick="goSlide(13)"><span class="nm-num">14</span>定量分析</div>
+          <div class="nav-map-item" onclick="goSlide(14)"><span class="nm-num">15</span>定性研究</div>
+          <div class="nav-map-item" onclick="goSlide(15)"><span class="nm-num">16</span>调研: 人与链</div>
+          <div class="nav-map-item" onclick="goSlide(16)"><span class="nm-num">17</span>调研: 空间与规划</div>
+          <div class="nav-map-item" onclick="goSlide(17)"><span class="nm-num">18</span>实地调研方案</div>
+          <div class="nav-map-item" onclick="goSlide(18)"><span class="nm-num">19</span>时间计划</div>
+          <div class="nav-map-item" onclick="goSlide(19)"><span class="nm-num">20</span>成果预期</div>
+          <div class="nav-map-item" onclick="goSlide(20)"><span class="nm-num">21</span>专家阵容</div>
+          <div class="nav-map-item" onclick="goSlide(21)"><span class="nm-num">22</span>致谢</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 3: 研究背景(一) ==================== -->
+    <div class="slide" data-slide="2">
+      <div class="slide-inner">
+        <div class="slide-tag">研究背景</div>
+        <div class="slide-title">市场结构性变迁</div>
+        <div class="highlight-text">市场驱动力从"有没有"转向"好不好"</div>
+
+        <div class="cards-grid cards-3 mb-2">
+          <div class="card card-accent">
+            <div class="card-number">53.3%</div>
+            <div class="card-label">改善型需求占比 (2025)</div>
+          </div>
+          <div class="card card-warning">
+            <div class="card-number" style="color:var(--warning)">-15.4%</div>
+            <div class="card-label">500万以下成交占比降幅</div>
+          </div>
+          <div class="card card-gold">
+            <div class="card-number" style="color:var(--accent)">+16%</div>
+            <div class="card-label">千万以上成交占比增幅</div>
+          </div>
+        </div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">需求侧详细数据</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>中心城区大量<strong>80-90年代房改房和早期商品房</strong>，户型陈旧、配套落后</li>
+                <li>家庭处于<strong>"资产富裕、流动性贫困"</strong>状态</li>
+                <li>核心症结：中心城区存量住房功能老化 vs 居民"住有宜居"需求升级</li>
+                <li>2025年改善型需求占比超53%，大户型(120㎡+)与高总价(1000万+)趋势上升</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">供给侧详细数据</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>新房销售面积同比 <strong style="color:var(--error)">-7.9%</strong></li>
+                <li>新房去化周期高达 <strong style="color:var(--warning)">25.8个月</strong></li>
+                <li>12·24新政后二手房成交量 <strong style="color:var(--success)">+33%</strong></li>
+                <li>市场陷入"低活跃度—低预期—低流动性"负向循环</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="iframe-card" id="ifc-structure">
+          <div class="iframe-card-header" onclick="toggleIframe(this)">
+            <div class="iframe-card-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg></div>
+            <div class="iframe-card-info">
+              <div class="iframe-card-title">商品住房成交结构演化</div>
+              <div class="iframe-card-desc">2021-2025年各总价段/面积段成交占比变化</div>
+            </div>
+            <div class="iframe-card-actions">
+              <a class="iframe-card-link" href="https://hemayou.github.io/housing_exchange_structure/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">新窗口打开</a>
+              <div class="iframe-card-expand"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+            </div>
+          </div>
+          <div class="iframe-card-body" data-src="https://hemayou.github.io/housing_exchange_structure/"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 4: 政策背景 ==================== -->
+    <div class="slide" data-slide="3">
+      <div class="slide-inner">
+        <div class="slide-tag">研究背景</div>
+        <div class="slide-title">政策背景</div>
+        <div class="slide-subtitle">从中央到地方的住房政策演进</div>
+
+        <div class="cards-grid cards-2 mb-2">
+          <div class="card card-accent">
+            <h4>🏛️ 中央层面</h4>
+            <p>2025年中央城市工作会议提出"存量提质增效"<br>二十届四中全会："因城施策增加改善性住房供给"</p>
+          </div>
+          <div class="card card-gold">
+            <h4>🏙️ 北京市层面</h4>
+            <p>"十五五"规划：从"住有所居"迈向"住有宜居"<br>城市更新政策激励工具箱(1.0版)</p>
+          </div>
+        </div>
+
+        <!-- Policy Timeline SVG -->
+        <div class="section-label">政策演进时间线</div>
+        <div class="policy-tl">
+          <div class="policy-item">
+            <h5>二十届四中全会</h5>
+            <p>"因城施策增加改善性住房供给"，明确改善型需求的政策地位</p>
+          </div>
+          <div class="policy-item gold-dot">
+            <h5>2025年中央城市工作会议</h5>
+            <p>提出"存量提质增效"，住房工作重心从增量转向存量优化</p>
+          </div>
+          <div class="policy-item">
+            <h5>北京"十五五"规划</h5>
+            <p>明确"住有所居"迈向"住有宜居"的战略目标升级</p>
+          </div>
+          <div class="policy-item gold-dot">
+            <h5>城市更新政策工具箱 1.0版</h5>
+            <p>出台城市更新激励机制，为老旧住区更新提供政策通道</p>
+          </div>
+          <div class="policy-item">
+            <h5>"12·24"楼市新政</h5>
+            <p>系列刺激政策出台，二手房成交量应声上涨33%</p>
+          </div>
+        </div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">研究意义</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <p><strong>理论意义：</strong>构建"需求识别—困境诊断—更新干预—规划响应"系统分析框架</p>
+              <p class="mt-1"><strong>实践意义：</strong>精准识别需求空间分布、设计政策工具包、优化更新规划</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 5: 前期研究基础 ==================== -->
+    <div class="slide" data-slide="4">
+      <div class="slide-inner">
+        <div class="slide-tag">研究基础</div>
+        <div class="slide-title">前期专题研究积累</div>
+        <div class="slide-subtitle">8个专题研究工具，覆盖市场、人口、空间多个维度</div>
+
+        <div class="tools-grid">
+          <div class="tool-card" onclick="goSlide(9)">
+            <div class="tool-card-head">
+              <div class="tool-card-num">①</div>
+              <div>
+                <div class="tool-card-title">北京二手房成交量价地图</div>
+                <div class="tool-card-desc">多指标分析：成交均价、套数、面积、挂牌均价，时间范围2021-2026</div>
+              </div>
+            </div>
+            <div class="tool-card-finding"><strong>核心发现：</strong>热力图/choropleth展示各板块量价分布</div>
+          </div>
+
+          <div class="tool-card" onclick="goSlide(13)">
+            <div class="tool-card-head">
+              <div class="tool-card-num">②</div>
+              <div>
+                <div class="tool-card-title">全球房地产泡沫下跌分析</div>
+                <div class="tool-card-desc">t0=100标准化价格轨迹对比7个市场</div>
+              </div>
+            </div>
+            <div class="tool-card-finding"><strong>核心发现：</strong>北京31月下跌-23%，与日本早期轨迹类似，30-40%长期停滞风险</div>
+          </div>
+
+          <div class="tool-card" onclick="goSlide(9)">
+            <div class="tool-card-head">
+              <div class="tool-card-num">③</div>
+              <div>
+                <div class="tool-card-title">北京市人房关系分析</div>
+                <div class="tool-card-desc">桑基图展示人口与住房关系流动</div>
+              </div>
+            </div>
+            <div class="tool-card-finding"><strong>核心发现：</strong>常住/实有人口、京籍/非京籍、自有/租房/宿舍多维度关系</div>
+          </div>
+
+          <div class="tool-card" onclick="goSlide(13)">
+            <div class="tool-card-head">
+              <div class="tool-card-num">④</div>
+              <div>
+                <div class="tool-card-title">三周期叠加分析</div>
+                <div class="tool-card-desc">2021年基钦/朱格拉/康波三重周期同步下行</div>
+              </div>
+            </div>
+            <div class="tool-card-finding"><strong>核心发现：</strong>房地产投资拉低GDP增速3个百分点，新开工面积暴跌74%</div>
+          </div>
+
+          <div class="tool-card" onclick="goSlide(2)">
+            <div class="tool-card-head">
+              <div class="tool-card-num">⑤</div>
+              <div>
+                <div class="tool-card-title">商品住房成交结构演化</div>
+                <div class="tool-card-desc">2021-2025年各总价段/面积段成交占比变化</div>
+              </div>
+            </div>
+            <div class="tool-card-finding"><strong>核心发现：</strong>大户型(120㎡+)与高总价(1000万+)趋势上升</div>
+          </div>
+
+          <div class="tool-card" onclick="goSlide(11)">
+            <div class="tool-card-head">
+              <div class="tool-card-num">⑥</div>
+              <div>
+                <div class="tool-card-title">TOD+居住优化机遇区</div>
+                <div class="tool-card-desc">轨道交通线路+TOD机遇区+OPC社区交互地图</div>
+              </div>
+            </div>
+            <div class="tool-card-finding"><strong>核心发现：</strong>枢纽级/城市级/区域级/街区级微中心机遇分析</div>
+          </div>
+
+          <div class="tool-card" onclick="goSlide(10)">
+            <div class="tool-card-head">
+              <div class="tool-card-num">⑦</div>
+              <div>
+                <div class="tool-card-title">存量住房用地项目分析</div>
+                <div class="tool-card-desc">存量项目分类：逾期未开工、超期未竣工、正常推进</div>
+              </div>
+            </div>
+            <div class="tool-card-finding"><strong>核心发现：</strong>各行政区项目数量、地块面积、住宅类型构成</div>
+          </div>
+
+          <div class="tool-card" onclick="goSlide(10)">
+            <div class="tool-card-head">
+              <div class="tool-card-num">⑧</div>
+              <div>
+                <div class="tool-card-title">新房库存分析</div>
+                <div class="tool-card-desc">477个新房项目库存分析，各区去化率对比</div>
+              </div>
+            </div>
+            <div class="tool-card-finding"><strong>核心发现：</strong>价格段分布、销售阶段、风险预警</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 6: 核心问题 ==================== -->
+    <div class="slide" data-slide="5">
+      <div class="slide-inner">
+        <div class="slide-tag">研究切入</div>
+        <div class="slide-title">核心问题</div>
+        <div class="big-quote">谁想换，但换不动？</div>
+
+        <!-- 置换链条流程图 SVG -->
+        <div class="section-label">置换链条梗阻可视化</div>
+        <div class="svg-diagram">
+          <svg viewBox="0 0 900 180" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <!-- Node 1: 卖旧 -->
+            <rect x="20" y="40" width="200" height="100" rx="12" fill="var(--surface)" stroke="var(--error)" stroke-width="2"/>
+            <text x="120" y="75" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="18" font-weight="700" fill="var(--error)">卖旧难</text>
+            <text x="120" y="100" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">老旧房源挂牌周期长</text>
+            <text x="120" y="118" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">价格持续下行</text>
+            <!-- Arrow 1 -->
+            <path d="M225 90 L290 90" stroke="var(--text-faint)" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+            <text x="258" y="82" text-anchor="middle" font-size="22" fill="var(--error)">✕</text>
+            <!-- Node 2: 买新 -->
+            <rect x="295" y="40" width="200" height="100" rx="12" fill="var(--surface)" stroke="var(--warning)" stroke-width="2"/>
+            <text x="395" y="75" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="18" font-weight="700" fill="var(--warning)">买新贵</text>
+            <text x="395" y="100" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">改善型新房总价高</text>
+            <text x="395" y="118" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">首付资金缺口大</text>
+            <!-- Arrow 2 -->
+            <path d="M500 90 L565 90" stroke="var(--text-faint)" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+            <text x="533" y="82" text-anchor="middle" font-size="22" fill="var(--warning)">✕</text>
+            <!-- Node 3: 过渡 -->
+            <rect x="570" y="40" width="200" height="100" rx="12" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+            <text x="670" y="75" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="18" font-weight="700" fill="var(--accent)">过渡难</text>
+            <text x="670" y="100" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">换房周期不确定</text>
+            <text x="670" y="118" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">临时居住成本高</text>
+            <!-- Result -->
+            <path d="M775 90 L840 90" stroke="var(--text-faint)" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+            <rect x="798" y="60" width="90" height="60" rx="8" fill="var(--error-bg)" stroke="var(--error)" stroke-width="1.5"/>
+            <text x="843" y="86" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="13" font-weight="700" fill="var(--error)">链条</text>
+            <text x="843" y="104" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="13" font-weight="700" fill="var(--error)">断裂</text>
+            <defs><marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="var(--text-faint)"/></marker></defs>
+          </svg>
+        </div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">"卖旧难"堵点分析</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>老旧房源户型功能落后，市场竞争力弱</li>
+                <li>挂牌价与成交价价差扩大，卖方预期落空</li>
+                <li>二手房市场活跃度不足，成交周期延长</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">"买新贵"与"过渡难"堵点分析</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li><strong>买新贵：</strong>改善型新房集中在高总价段，首付与月供压力大</li>
+                <li><strong>过渡难：</strong>卖旧到入住新房之间的时间窗口不可控，租房过渡成本高</li>
+                <li>三个环节任一断裂，置换链条即告失灵</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 7: 核心立论 ==================== -->
+    <div class="slide" data-slide="6">
+      <div class="slide-inner">
+        <div class="slide-tag">核心立论</div>
+        <div class="slide-title">认知转变</div>
+
+        <div class="big-quote" style="margin:2rem 0">
+          将中心城区老旧住区更新<br>从"民生补短板工程"<br>重新定义为<br><span style="color:var(--accent)">"激活北京住房市场循环的战略支点"</span>
+        </div>
+
+        <!-- 认知转变 SVG -->
+        <div class="svg-diagram">
+          <svg viewBox="0 0 800 140" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="30" width="300" height="80" rx="12" fill="var(--surface)" stroke="var(--text-faint)" stroke-width="1.5" stroke-dasharray="6 3"/>
+            <text x="170" y="60" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="13" fill="var(--text-faint)">传统认知</text>
+            <text x="170" y="85" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="17" font-weight="600" fill="var(--text-muted)">民生补短板工程</text>
+            <path d="M330 70 L460 70" stroke="var(--accent)" stroke-width="3" fill="none" marker-end="url(#arrowGold)"/>
+            <text x="395" y="58" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="13" font-weight="600" fill="var(--accent)">重新定义</text>
+            <rect x="470" y="30" width="310" height="80" rx="12" fill="var(--accent-bg)" stroke="var(--accent)" stroke-width="2"/>
+            <text x="625" y="60" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="13" fill="var(--accent)">战略认知</text>
+            <text x="625" y="85" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="17" font-weight="700" fill="var(--accent)">激活市场循环的战略支点</text>
+            <defs><marker id="arrowGold" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="var(--accent)"/></marker></defs>
+          </svg>
+        </div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">论证逻辑</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>老旧住区更新不仅是民生工程，更是<strong>打通置换链条</strong>的关键一环</li>
+                <li>通过更新释放存量住房流动性，激活二手房市场</li>
+                <li>二手房活跃带动新房去化，形成"更新—置换—去化"正向循环</li>
+                <li>规划响应需要从被动补缺转向<strong>主动引导市场循环</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 8: 三个关键难题 ==================== -->
+    <div class="slide" data-slide="7">
+      <div class="slide-inner">
+        <div class="slide-tag">关键难题</div>
+        <div class="slide-title">三个关键难题</div>
+        <div class="slide-subtitle">从意愿到行动的三重障碍</div>
+
+        <div class="cards-grid cards-3">
+          <div class="card card-error" style="text-align:center">
+            <div style="font-size:2.5rem;margin-bottom:0.5rem">🎯</div>
+            <h4 style="color:var(--error)">难题一</h4>
+            <p style="font-size:1.1rem;color:var(--text);font-weight:600;margin:0.5rem 0">意愿 ≠ 有效需求</p>
+            <p>有改善意愿不等于有购买能力，大量"想换但换不起"的家庭被排除在有效需求之外</p>
+          </div>
+          <div class="card card-warning" style="text-align:center">
+            <div style="font-size:2.5rem;margin-bottom:0.5rem">🔗</div>
+            <h4 style="color:var(--warning)">难题二</h4>
+            <p style="font-size:1.1rem;color:var(--text);font-weight:600;margin:0.5rem 0">置换链条"黑箱"</p>
+            <p>卖旧→买新→过渡的完整链条内部传导机制不透明，堵点难以精准定位</p>
+          </div>
+          <div class="card card-accent" style="text-align:center">
+            <div style="font-size:2.5rem;margin-bottom:0.5rem">🏘️</div>
+            <h4 style="color:var(--accent)">难题三</h4>
+            <p style="font-size:1.1rem;color:var(--text);font-weight:600;margin:0.5rem 0">更新意愿高度异质性</p>
+            <p>不同社区、不同人群的更新需求和意愿差异巨大，"一刀切"政策难以奏效</p>
+          </div>
+        </div>
+
+        <div class="expandable mt-2">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">难题之间的关联</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <p>三个难题层层递进：<strong>意愿识别</strong>（谁想换）→ <strong>链条诊断</strong>（为什么换不动）→ <strong>异质性分析</strong>（不同群体的差异化困境）。研究需要穿透每一层，才能找到精准的政策干预点。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 9: 研究目标总纲 ==================== -->
+    <div class="slide" data-slide="8">
+      <div class="slide-inner">
+        <div class="slide-tag">研究目标</div>
+        <div class="slide-title">研究目标总纲</div>
+        <div class="highlight-text">总目标分解为三个子问题</div>
+
+        <!-- Three sub-questions SVG -->
+        <div class="svg-diagram">
+          <svg viewBox="0 0 900 220" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <!-- Central node -->
+            <rect x="300" y="10" width="300" height="56" rx="28" fill="var(--primary-bg)" stroke="var(--primary)" stroke-width="2"/>
+            <text x="450" y="44" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="16" font-weight="700" fill="var(--primary)">研究总目标</text>
+            <!-- Lines -->
+            <line x1="350" y1="66" x2="150" y2="120" stroke="var(--border)" stroke-width="1.5"/>
+            <line x1="450" y1="66" x2="450" y2="120" stroke="var(--border)" stroke-width="1.5"/>
+            <line x1="550" y1="66" x2="750" y2="120" stroke="var(--border)" stroke-width="1.5"/>
+            <!-- Q1 -->
+            <rect x="30" y="120" width="240" height="90" rx="12" fill="var(--surface)" stroke="var(--primary)" stroke-width="1.5"/>
+            <text x="150" y="148" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" font-weight="600" fill="var(--primary)">Q1 · 需求侧</text>
+            <text x="150" y="172" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="16" font-weight="700" fill="var(--text)">"是谁与在哪"</text>
+            <text x="150" y="196" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-muted)">改善需求人群画像与空间分布</text>
+            <!-- Q2 -->
+            <rect x="330" y="120" width="240" height="90" rx="12" fill="var(--surface)" stroke="var(--warning)" stroke-width="1.5"/>
+            <text x="450" y="148" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" font-weight="600" fill="var(--warning)">Q2 · 供给侧</text>
+            <text x="450" y="172" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="16" font-weight="700" fill="var(--text)">"堵点何在"</text>
+            <text x="450" y="196" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-muted)">置换链条堵点与库存风险诊断</text>
+            <!-- Q3 -->
+            <rect x="630" y="120" width="240" height="90" rx="12" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+            <text x="750" y="148" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" font-weight="600" fill="var(--accent)">Q3 · 干预路径</text>
+            <text x="750" y="172" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="16" font-weight="700" fill="var(--text)">"如何打通"</text>
+            <text x="750" y="196" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-muted)">政策工具选择与更新模式设计</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 10: 子问题一 ==================== -->
+    <div class="slide" data-slide="9">
+      <div class="slide-inner">
+        <div class="slide-tag">Q1 · 需求侧</div>
+        <div class="slide-title">是谁与在哪</div>
+        <div class="slide-subtitle">改善需求人群画像与空间分布识别</div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">具体研究内容</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>识别改善型需求主体人群：年龄、收入、家庭结构、现有住房条件</li>
+                <li>分析需求的空间分布特征：哪些板块/街道的改善需求最为集中</li>
+                <li>区分"意愿需求"与"有效需求"：购买力约束下的真实需求规模</li>
+                <li>建立需求侧微观数据库，为政策精准施策提供依据</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="research-iframe-grid">
+          <div class="iframe-card">
+            <div class="iframe-card-header" onclick="toggleIframe(this)">
+              <div class="iframe-card-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+              <div class="iframe-card-info">
+                <div class="iframe-card-title">北京市人房关系分析</div>
+                <div class="iframe-card-desc">桑基图展示人口与住房关系流动</div>
+              </div>
+              <div class="iframe-card-actions">
+                <a class="iframe-card-link" href="https://hemayou.github.io/bj_housing_pop_relation/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">新窗口打开</a>
+                <div class="iframe-card-expand"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+              </div>
+            </div>
+            <div class="iframe-card-body" data-src="https://hemayou.github.io/bj_housing_pop_relation/"></div>
+          </div>
+
+          <div class="iframe-card">
+            <div class="iframe-card-header" onclick="toggleIframe(this)">
+              <div class="iframe-card-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div class="iframe-card-info">
+                <div class="iframe-card-title">北京二手房成交量价地图</div>
+                <div class="iframe-card-desc">多指标热力图/choropleth展示量价分布</div>
+              </div>
+              <div class="iframe-card-actions">
+                <a class="iframe-card-link" href="https://yrtlk33ennnw.space.minimaxi.com" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">新窗口打开</a>
+                <div class="iframe-card-expand"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+              </div>
+            </div>
+            <div class="iframe-card-body" data-src="https://yrtlk33ennnw.space.minimaxi.com"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 11: 子问题二 ==================== -->
+    <div class="slide" data-slide="10">
+      <div class="slide-inner">
+        <div class="slide-tag">Q2 · 供给侧</div>
+        <div class="slide-title">堵点何在</div>
+        <div class="slide-subtitle">置换链条堵点与库存风险诊断</div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">交易层堵点</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>二手房挂牌量高企但成交率低</li>
+                <li>新房去化周期拉长至25.8个月</li>
+                <li>买卖双方价格预期差距扩大</li>
+                <li>金融支持工具不足，首付/贷款政策制约置换</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">更新层堵点</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>存量用地项目推进缓慢：逾期未开工、超期未竣工</li>
+                <li>更新改造资金筹措难度大</li>
+                <li>居民意见难以统一，社区协商成本高</li>
+                <li>更新后产品与市场需求不匹配风险</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="research-iframe-grid">
+          <div class="iframe-card">
+            <div class="iframe-card-header" onclick="toggleIframe(this)">
+              <div class="iframe-card-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+              <div class="iframe-card-info">
+                <div class="iframe-card-title">新房库存分析</div>
+                <div class="iframe-card-desc">477个项目库存·去化率·价格段·风险预警</div>
+              </div>
+              <div class="iframe-card-actions">
+                <a class="iframe-card-link" href="https://hemayou.github.io/new_housing_stocks/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">新窗口打开</a>
+                <div class="iframe-card-expand"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+              </div>
+            </div>
+            <div class="iframe-card-body" data-src="https://hemayou.github.io/new_housing_stocks/"></div>
+          </div>
+
+          <div class="iframe-card">
+            <div class="iframe-card-header" onclick="toggleIframe(this)">
+              <div class="iframe-card-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a4 4 0 00-8 0v2"/></svg></div>
+              <div class="iframe-card-info">
+                <div class="iframe-card-title">存量住房用地项目分析</div>
+                <div class="iframe-card-desc">逾期未开工·超期未竣工·正常推进分类</div>
+              </div>
+              <div class="iframe-card-actions">
+                <a class="iframe-card-link" href="https://hemayou.github.io/stock_housing_prj/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">新窗口打开</a>
+                <div class="iframe-card-expand"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+              </div>
+            </div>
+            <div class="iframe-card-body" data-src="https://hemayou.github.io/stock_housing_prj/"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 12: 子问题三 ==================== -->
+    <div class="slide" data-slide="11">
+      <div class="slide-inner">
+        <div class="slide-tag">Q3 · 干预路径</div>
+        <div class="slide-title">如何打通</div>
+        <div class="slide-subtitle">政策工具选择与更新模式设计</div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">政策工具选择</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>金融工具：降低改善型购房首付比例、优化贷款政策</li>
+                <li>交易工具：以旧换新、房屋置换补贴、二手房收购</li>
+                <li>过渡工具：临时周转房源、租金补贴</li>
+                <li>税费工具：契税减免、增值税调整</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">更新模式设计</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>TOD导向的居住优化：围绕轨道站点重构居住空间</li>
+                <li>城市更新+住房改善联动：更新释放优质地块，引导改善型供给</li>
+                <li>老旧住区原拆原建/加装电梯/综合整治分类施策</li>
+                <li>社区参与式更新：居民主体、政府引导、市场参与</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="iframe-card">
+          <div class="iframe-card-header" onclick="toggleIframe(this)">
+            <div class="iframe-card-icon"><svg viewBox="0 0 24 24"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0112 2a8 8 0 018 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div class="iframe-card-info">
+              <div class="iframe-card-title">TOD+居住优化机遇区</div>
+              <div class="iframe-card-desc">轨道交通线路+TOD机遇区+OPC社区交互地图</div>
+            </div>
+            <div class="iframe-card-actions">
+              <a class="iframe-card-link" href="https://hemayou.github.io/bj_tod_housing/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">新窗口打开</a>
+              <div class="iframe-card-expand"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+            </div>
+          </div>
+          <div class="iframe-card-body" data-src="https://hemayou.github.io/bj_tod_housing/"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 13: 研究框架 ==================== -->
+    <div class="slide" data-slide="12">
+      <div class="slide-inner">
+        <div class="slide-tag">研究框架</div>
+        <div class="slide-title">逻辑主线</div>
+        <div class="slide-subtitle">小切口 → 大问题 → 关键杠杆 → 规划响应</div>
+
+        <!-- Large framework SVG -->
+        <div class="svg-diagram">
+          <svg viewBox="0 0 920 280" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <!-- Step 1 -->
+            <rect x="10" y="20" width="200" height="240" rx="14" fill="var(--surface)" stroke="var(--primary)" stroke-width="2"/>
+            <rect x="10" y="20" width="200" height="44" rx="14" fill="var(--primary)"/>
+            <rect x="10" y="50" width="200" height="14" fill="var(--primary)"/>
+            <text x="110" y="48" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="15" font-weight="700" fill="#fff">① 小切口</text>
+            <text x="110" y="85" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">置换链条梗阻</text>
+            <text x="110" y="108" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">谁想换但换不动？</text>
+            <text x="110" y="140" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">需求识别</text>
+            <text x="110" y="160" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">人群画像</text>
+            <text x="110" y="180" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">空间分布</text>
+            <!-- Arrow -->
+            <path d="M215 140 L245 140" stroke="var(--primary)" stroke-width="2" fill="none" marker-end="url(#arrowBlue)"/>
+
+            <!-- Step 2 -->
+            <rect x="250" y="20" width="200" height="240" rx="14" fill="var(--surface)" stroke="var(--warning)" stroke-width="2"/>
+            <rect x="250" y="20" width="200" height="44" rx="14" fill="var(--warning)"/>
+            <rect x="250" y="50" width="200" height="14" fill="var(--warning)"/>
+            <text x="350" y="48" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="15" font-weight="700" fill="#fff">② 大问题</text>
+            <text x="350" y="85" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">存量时代结构性困境</text>
+            <text x="350" y="108" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">市场循环为何失灵？</text>
+            <text x="350" y="140" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">困境诊断</text>
+            <text x="350" y="160" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">链条堵点定位</text>
+            <text x="350" y="180" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">库存风险评估</text>
+            <!-- Arrow -->
+            <path d="M455 140 L485 140" stroke="var(--warning)" stroke-width="2" fill="none" marker-end="url(#arrowOrange)"/>
+
+            <!-- Step 3 -->
+            <rect x="490" y="20" width="200" height="240" rx="14" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+            <rect x="490" y="20" width="200" height="44" rx="14" fill="var(--accent)"/>
+            <rect x="490" y="50" width="200" height="14" fill="var(--accent)"/>
+            <text x="590" y="48" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="15" font-weight="700" fill="#1a1c24">③ 关键杠杆</text>
+            <text x="590" y="85" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">老旧住区更新</text>
+            <text x="590" y="108" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">= 战略支点</text>
+            <text x="590" y="140" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">更新干预</text>
+            <text x="590" y="160" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">政策工具设计</text>
+            <text x="590" y="180" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">更新模式创新</text>
+            <!-- Arrow -->
+            <path d="M695 140 L725 140" stroke="var(--accent)" stroke-width="2" fill="none" marker-end="url(#arrowAccent)"/>
+
+            <!-- Step 4 -->
+            <rect x="730" y="20" width="180" height="240" rx="14" fill="var(--surface)" stroke="var(--success)" stroke-width="2"/>
+            <rect x="730" y="20" width="180" height="44" rx="14" fill="var(--success)"/>
+            <rect x="730" y="50" width="180" height="14" fill="var(--success)"/>
+            <text x="820" y="48" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="15" font-weight="700" fill="#fff">④ 规划响应</text>
+            <text x="820" y="85" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">规划策略建议</text>
+            <text x="820" y="108" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="var(--text-muted)">政策工具包</text>
+            <text x="820" y="140" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">规划响应</text>
+            <text x="820" y="160" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">空间落位</text>
+            <text x="820" y="180" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">决策闭环</text>
+
+            <defs>
+              <marker id="arrowBlue" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="var(--primary)"/></marker>
+              <marker id="arrowOrange" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="var(--warning)"/></marker>
+              <marker id="arrowAccent" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="var(--accent)"/></marker>
+            </defs>
+          </svg>
+        </div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">各步骤详细内容</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <p><strong>① 小切口：</strong>从置换链条梗阻入手，聚焦"谁想换但换不动"这一微观现象</p>
+              <p class="mt-1"><strong>② 大问题：</strong>上升到存量时代结构性困境，理解市场循环为何失灵的系统性原因</p>
+              <p class="mt-1"><strong>③ 关键杠杆：</strong>发现老旧住区更新是打通循环的战略支点，设计政策工具和更新模式</p>
+              <p class="mt-1"><strong>④ 规划响应：</strong>落地为规划策略建议和政策工具包，实现空间落位和决策闭环</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 14: 定量分析 ==================== -->
+    <div class="slide" data-slide="13">
+      <div class="slide-inner">
+        <div class="slide-tag">研究方法</div>
+        <div class="slide-title">定量分析方法</div>
+        <div class="slide-subtitle">住房需求抽样调查 + 板块市场数据挖掘 + 空间分析</div>
+
+        <div class="cards-grid cards-3 mb-2">
+          <div class="card card-accent">
+            <h4>📊 需求抽样调查</h4>
+            <p>大样本问卷调查，覆盖多类人群与区域，量化改善需求规模与结构</p>
+          </div>
+          <div class="card card-gold">
+            <h4>📈 板块市场数据挖掘</h4>
+            <p>成交数据、挂牌数据、去化数据多维度交叉分析，识别板块差异</p>
+          </div>
+          <div class="card card-success">
+            <h4>🗺️ 空间分析</h4>
+            <p>GIS空间建模，叠加人口、住房、交通、设施数据，识别机遇区</p>
+          </div>
+        </div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">定量方法详细说明</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li><strong>抽样调查：</strong>分层随机抽样，覆盖中心城区与近郊，问卷+深度访谈结合</li>
+                <li><strong>市场数据：</strong>链家/贝壳交易数据、住建委网签数据、土地出让数据</li>
+                <li><strong>空间分析：</strong>热点分析、核密度分析、可达性分析、叠加分析</li>
+                <li><strong>周期分析：</strong>基钦周期(库存)、朱格拉周期(投资)、康波周期(技术)三重叠加</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="research-iframe-grid">
+          <div class="iframe-card">
+            <div class="iframe-card-header" onclick="toggleIframe(this)">
+              <div class="iframe-card-icon"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+              <div class="iframe-card-info">
+                <div class="iframe-card-title">三周期叠加分析</div>
+                <div class="iframe-card-desc">基钦/朱格拉/康波三重周期同步下行分析</div>
+              </div>
+              <div class="iframe-card-actions">
+                <a class="iframe-card-link" href="https://hemayou.github.io/cycle_research/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">新窗口打开</a>
+                <div class="iframe-card-expand"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+              </div>
+            </div>
+            <div class="iframe-card-body" data-src="https://hemayou.github.io/cycle_research/"></div>
+          </div>
+
+          <div class="iframe-card">
+            <div class="iframe-card-header" onclick="toggleIframe(this)">
+              <div class="iframe-card-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div>
+              <div class="iframe-card-info">
+                <div class="iframe-card-title">全球房地产泡沫下跌分析</div>
+                <div class="iframe-card-desc">t0=100标准化价格轨迹对比7个市场</div>
+              </div>
+              <div class="iframe-card-actions">
+                <a class="iframe-card-link" href="https://hemayou.github.io/Global_RealEstate_Tracker/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">新窗口打开</a>
+                <div class="iframe-card-expand"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+              </div>
+            </div>
+            <div class="iframe-card-body" data-src="https://hemayou.github.io/Global_RealEstate_Tracker/"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 15: 定性研究 ==================== -->
+    <div class="slide" data-slide="14">
+      <div class="slide-inner">
+        <div class="slide-tag">研究方法</div>
+        <div class="slide-title">定性研究方法</div>
+        <div class="slide-subtitle">深度访谈 + 案例研究 + 数据融合</div>
+
+        <div class="cards-grid cards-2 mb-2">
+          <div class="card card-accent">
+            <h4>🎤 深度访谈</h4>
+            <div class="expandable" style="margin:0.5rem 0;border-color:var(--border)">
+              <button class="expand-trigger" onclick="toggleExpand(this);event.stopPropagation()" style="padding:0.5rem 0.75rem">
+                <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+                <span class="expand-trigger-text" style="font-size:0.85rem">访谈对象</span>
+                <span class="expand-hint">点击展开</span>
+              </button>
+              <div class="expand-content">
+                <div class="expand-content-inner" style="font-size:0.85rem">
+                  <ul>
+                    <li><strong>房产中介：</strong>链家等门店经理、资深经纪人，了解一线交易堵点</li>
+                    <li><strong>社区工作者：</strong>街道办、居委会，掌握居民更新意愿真实情况</li>
+                    <li><strong>政府官员：</strong>住建、规自、发改等部门，了解政策制定逻辑</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card card-gold">
+            <h4>🏘️ 案例研究</h4>
+            <div class="expandable" style="margin:0.5rem 0;border-color:var(--border)">
+              <button class="expand-trigger" onclick="toggleExpand(this);event.stopPropagation()" style="padding:0.5rem 0.75rem">
+                <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+                <span class="expand-trigger-text" style="font-size:0.85rem">研究案例</span>
+                <span class="expand-hint">点击展开</span>
+              </button>
+              <div class="expand-content">
+                <div class="expand-content-inner" style="font-size:0.85rem">
+                  <ul>
+                    <li><strong>劲松：</strong>社区微更新典型案例</li>
+                    <li><strong>团结湖：</strong>成熟社区改善需求集中区</li>
+                    <li><strong>蒲黄榆：</strong>老旧住区更新探索</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 16: 调研设计（一） ==================== -->
+    <div class="slide" data-slide="15">
+      <div class="slide-inner">
+        <div class="slide-tag">调研设计</div>
+        <div class="slide-title">从"人"与"链"出发</div>
+
+        <div class="cards-grid cards-2">
+          <div class="card card-accent">
+            <h4>👥 从"人"出发：三类关键人群</h4>
+            <div class="expandable" style="margin:0.5rem 0;border-color:var(--border)">
+              <button class="expand-trigger" onclick="toggleExpand(this);event.stopPropagation()" style="padding:0.5rem 0.75rem">
+                <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+                <span class="expand-trigger-text" style="font-size:0.85rem">三类人群详情</span>
+                <span class="expand-hint">点击展开</span>
+              </button>
+              <div class="expand-content">
+                <div class="expand-content-inner" style="font-size:0.85rem">
+                  <ul>
+                    <li><strong>改善型换房家庭：</strong>已有住房但户型/区位不满意，有置换意愿</li>
+                    <li><strong>老旧住区居民：</strong>居住在80-90年代房改房/早期商品房中的家庭</li>
+                    <li><strong>新市民/青年群体：</strong>首次购房需求，受限于购买力和资格</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card card-warning">
+            <h4>🔗 从"链"切入：置换链条堵点诊断</h4>
+            <div class="expandable" style="margin:0.5rem 0;border-color:var(--border)">
+              <button class="expand-trigger" onclick="toggleExpand(this);event.stopPropagation()" style="padding:0.5rem 0.75rem">
+                <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+                <span class="expand-trigger-text" style="font-size:0.85rem">堵点诊断内容</span>
+                <span class="expand-hint">点击展开</span>
+              </button>
+              <div class="expand-content">
+                <div class="expand-content-inner" style="font-size:0.85rem">
+                  <ul>
+                    <li>二手房挂牌-带看-成交全链条效率分析</li>
+                    <li>新房认购-签约-网签-贷款审批周期分析</li>
+                    <li>置换家庭的时间成本与资金缺口测算</li>
+                    <li>中介机构视角的交易摩擦因素收集</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 调研设计逻辑图 SVG -->
+        <div class="section-label mt-2">调研逻辑关系</div>
+        <div class="svg-diagram">
+          <svg viewBox="0 0 700 160" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="30" width="140" height="60" rx="10" fill="var(--primary-bg)" stroke="var(--primary)" stroke-width="1.5"/>
+            <text x="90" y="55" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="13" font-weight="600" fill="var(--primary)">人</text>
+            <text x="90" y="73" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="10" fill="var(--text-muted)">三类关键人群</text>
+            <path d="M165 60 L210 60" stroke="var(--border)" stroke-width="1.5" marker-end="url(#arrowGray)"/>
+
+            <rect x="215" y="30" width="140" height="60" rx="10" fill="var(--warning-bg)" stroke="var(--warning)" stroke-width="1.5"/>
+            <text x="285" y="55" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="13" font-weight="600" fill="var(--warning)">链</text>
+            <text x="285" y="73" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="10" fill="var(--text-muted)">置换链条堵点</text>
+            <path d="M360 60 L405 60" stroke="var(--border)" stroke-width="1.5" marker-end="url(#arrowGray)"/>
+
+            <rect x="410" y="30" width="140" height="60" rx="10" fill="var(--accent-bg)" stroke="var(--accent)" stroke-width="1.5"/>
+            <text x="480" y="55" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="13" font-weight="600" fill="var(--accent)">空间</text>
+            <text x="480" y="73" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="10" fill="var(--text-muted)">双轮驱动</text>
+            <path d="M555 60 L600 60" stroke="var(--border)" stroke-width="1.5" marker-end="url(#arrowGray)"/>
+
+            <rect x="605" y="30" width="80" height="60" rx="10" fill="var(--success-bg)" stroke="var(--success)" stroke-width="1.5"/>
+            <text x="645" y="55" text-anchor="middle" font-family="Noto Serif SC,serif" font-size="13" font-weight="600" fill="var(--success)">规划</text>
+            <text x="645" y="73" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="10" fill="var(--text-muted)">决策闭环</text>
+
+            <!-- Bottom labels -->
+            <text x="90" y="120" text-anchor="middle" font-size="10" fill="var(--text-faint)">是谁？意愿多大？</text>
+            <text x="285" y="120" text-anchor="middle" font-size="10" fill="var(--text-faint)">卡在哪个环节？</text>
+            <text x="480" y="120" text-anchor="middle" font-size="10" fill="var(--text-faint)">在哪里落地？</text>
+            <text x="645" y="120" text-anchor="middle" font-size="10" fill="var(--text-faint)">如何收束？</text>
+
+            <defs><marker id="arrowGray" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="var(--border)"/></marker></defs>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 17: 调研设计（二） ==================== -->
+    <div class="slide" data-slide="16">
+      <div class="slide-inner">
+        <div class="slide-tag">调研设计</div>
+        <div class="slide-title">从"空间"与"规划"收束</div>
+
+        <div class="cards-grid cards-2">
+          <div class="card card-accent">
+            <h4>🗺️ 从"空间"落地：双轮驱动策略</h4>
+            <div class="expandable" style="margin:0.5rem 0;border-color:var(--border)">
+              <button class="expand-trigger" onclick="toggleExpand(this);event.stopPropagation()" style="padding:0.5rem 0.75rem">
+                <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+                <span class="expand-trigger-text" style="font-size:0.85rem">空间策略详情</span>
+                <span class="expand-hint">点击展开</span>
+              </button>
+              <div class="expand-content">
+                <div class="expand-content-inner" style="font-size:0.85rem">
+                  <ul>
+                    <li><strong>更新驱动轮：</strong>通过老旧住区更新释放存量土地和住房资源</li>
+                    <li><strong>TOD驱动轮：</strong>围绕轨道站点优化居住空间布局</li>
+                    <li>两个驱动轮在空间上叠加，形成机遇区</li>
+                    <li>识别重点街道和社区，精准施策</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card card-success">
+            <h4>📋 从"规划"收束：决策闭环</h4>
+            <div class="expandable" style="margin:0.5rem 0;border-color:var(--border)">
+              <button class="expand-trigger" onclick="toggleExpand(this);event.stopPropagation()" style="padding:0.5rem 0.75rem">
+                <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+                <span class="expand-trigger-text" style="font-size:0.85rem">决策闭环设计</span>
+                <span class="expand-hint">点击展开</span>
+              </button>
+              <div class="expand-content">
+                <div class="expand-content-inner" style="font-size:0.85rem">
+                  <ul>
+                    <li>需求预测→供给规划→政策设计→实施评估→反馈调整</li>
+                    <li>建立动态监测指标体系</li>
+                    <li>形成"诊断-处方-跟踪"的规划响应闭环</li>
+                    <li>输出可操作的规划建议和政策工具包</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 18: 实地调研方案 ==================== -->
+    <div class="slide" data-slide="17">
+      <div class="slide-inner">
+        <div class="slide-tag">调研设计</div>
+        <div class="slide-title">实地调研方案</div>
+        <div class="slide-subtitle">五类调研对象，多维度数据采集</div>
+
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">完整调研方案表</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <table class="matrix-table">
+                <thead>
+                  <tr>
+                    <th>调研对象</th>
+                    <th>调研类型</th>
+                    <th>聚焦内容</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>新建好房子项目</strong></td>
+                    <td>实地踏勘 + 销售访谈</td>
+                    <td>改善型产品特征、购房者画像、去化情况、价格策略</td>
+                  </tr>
+                  <tr>
+                    <td><strong>老旧住区典型街道</strong></td>
+                    <td>社区观察 + 居民问卷</td>
+                    <td>居住现状、更新意愿、搬迁条件、社区诉求</td>
+                  </tr>
+                  <tr>
+                    <td><strong>典型楼栋调研</strong></td>
+                    <td>入户访谈 + 建筑评估</td>
+                    <td>户型现状、功能缺陷、改造可行性、居民意见</td>
+                  </tr>
+                  <tr>
+                    <td><strong>链家门店访谈</strong></td>
+                    <td>深度访谈 + 数据采集</td>
+                    <td>交易堵点、客户画像、置换周期、市场预期</td>
+                  </tr>
+                  <tr>
+                    <td><strong>专家研讨会</strong></td>
+                    <td>座谈 + 方案评审</td>
+                    <td>政策可行性、方案评估、跨领域观点整合</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Matrix diagram SVG -->
+        <div class="section-label mt-2">调研设计矩阵</div>
+        <div class="svg-diagram">
+          <svg viewBox="0 0 800 240" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <!-- Y axis label -->
+            <text x="15" y="20" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)" transform="rotate(90 15 20)">定性 ← → 定量</text>
+            <!-- X axis label -->
+            <text x="440" y="232" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="var(--text-faint)">微观(个体) ← → 宏观(市场)</text>
+            <!-- Grid -->
+            <line x1="60" y1="10" x2="60" y2="210" stroke="var(--border)" stroke-width="1"/>
+            <line x1="60" y1="210" x2="780" y2="210" stroke="var(--border)" stroke-width="1"/>
+            <!-- Quadrant boxes -->
+            <rect x="80" y="20" width="300" height="85" rx="8" fill="var(--primary-bg)" stroke="var(--primary)" stroke-width="1" opacity="0.6"/>
+            <text x="230" y="45" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" font-weight="600" fill="var(--primary)">微观定性</text>
+            <text x="230" y="65" text-anchor="middle" font-size="10" fill="var(--text-muted)">入户访谈·社区观察</text>
+            <text x="230" y="82" text-anchor="middle" font-size="10" fill="var(--text-muted)">门店深访·典型楼栋</text>
+
+            <rect x="420" y="20" width="340" height="85" rx="8" fill="var(--accent-bg)" stroke="var(--accent)" stroke-width="1" opacity="0.6"/>
+            <text x="590" y="45" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" font-weight="600" fill="var(--accent)">宏观定性</text>
+            <text x="590" y="65" text-anchor="middle" font-size="10" fill="var(--text-muted)">专家研讨会·政策分析</text>
+            <text x="590" y="82" text-anchor="middle" font-size="10" fill="var(--text-muted)">案例比较研究</text>
+
+            <rect x="80" y="115" width="300" height="85" rx="8" fill="var(--success-bg)" stroke="var(--success)" stroke-width="1" opacity="0.6"/>
+            <text x="230" y="140" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" font-weight="600" fill="var(--success)">微观定量</text>
+            <text x="230" y="160" text-anchor="middle" font-size="10" fill="var(--text-muted)">居民问卷调查</text>
+            <text x="230" y="177" text-anchor="middle" font-size="10" fill="var(--text-muted)">购房者需求量化</text>
+
+            <rect x="420" y="115" width="340" height="85" rx="8" fill="var(--warning-bg)" stroke="var(--warning)" stroke-width="1" opacity="0.6"/>
+            <text x="590" y="140" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" font-weight="600" fill="var(--warning)">宏观定量</text>
+            <text x="590" y="160" text-anchor="middle" font-size="10" fill="var(--text-muted)">市场数据挖掘·GIS空间分析</text>
+            <text x="590" y="177" text-anchor="middle" font-size="10" fill="var(--text-muted)">周期模型·去化率测算</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 19: 时间计划 ==================== -->
+    <div class="slide" data-slide="18">
+      <div class="slide-inner">
+        <div class="slide-tag">时间安排</div>
+        <div class="slide-title">研究时间计划</div>
+        <div class="slide-subtitle">五阶段推进，2026年4月—12月</div>
+
+        <!-- Gantt Chart -->
+        <div class="gantt mt-2">
+          <div style="display:flex;gap:0.75rem;margin-bottom:0.75rem;padding-left:128px">
+            <div style="flex:1;text-align:center;font-size:0.75rem;color:var(--text-faint)">4月</div>
+            <div style="flex:1;text-align:center;font-size:0.75rem;color:var(--text-faint)">5月</div>
+            <div style="flex:1;text-align:center;font-size:0.75rem;color:var(--text-faint)">6月</div>
+            <div style="flex:1;text-align:center;font-size:0.75rem;color:var(--text-faint)">7月</div>
+            <div style="flex:1;text-align:center;font-size:0.75rem;color:var(--text-faint)">8月</div>
+            <div style="flex:1;text-align:center;font-size:0.75rem;color:var(--text-faint)">9月</div>
+            <div style="flex:1;text-align:center;font-size:0.75rem;color:var(--text-faint)">10月</div>
+            <div style="flex:1;text-align:center;font-size:0.75rem;color:var(--text-faint)">11月</div>
+            <div style="flex:1;text-align:center;font-size:0.75rem;color:var(--text-faint)">12月</div>
+          </div>
+          <div class="gantt-row">
+            <div class="gantt-label">阶段一</div>
+            <div class="gantt-track"><div class="gantt-bar" style="left:0%;width:22.2%;background:var(--primary)">开题与理论准备</div></div>
+          </div>
+          <div class="gantt-row">
+            <div class="gantt-label">阶段二</div>
+            <div class="gantt-track"><div class="gantt-bar" style="left:22.2%;width:33.3%;background:var(--warning)">数据收集与实地调研</div></div>
+          </div>
+          <div class="gantt-row">
+            <div class="gantt-label">阶段三</div>
+            <div class="gantt-track"><div class="gantt-bar" style="left:55.5%;width:22.2%;background:var(--accent)">数据分析与报告撰写</div></div>
+          </div>
+          <div class="gantt-row">
+            <div class="gantt-label">阶段四</div>
+            <div class="gantt-track"><div class="gantt-bar" style="left:77.7%;width:11.1%;background:var(--success)">政策建议提炼</div></div>
+          </div>
+          <div class="gantt-row">
+            <div class="gantt-label">阶段五</div>
+            <div class="gantt-track"><div class="gantt-bar" style="left:88.8%;width:11.2%;background:var(--error)">成果提交</div></div>
+          </div>
+        </div>
+
+        <div class="expandable mt-2">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">阶段一：开题与理论准备 (04-05月)</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>文献综述与理论框架构建</li>
+                <li>开题报告撰写与专家评审</li>
+                <li>调研方案设计与问卷测试</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">阶段二：数据收集与实地调研 (06-08月)</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>居民问卷调查实施（大样本）</li>
+                <li>实地走访：新建项目、老旧住区、链家门店</li>
+                <li>深度访谈：中介、社区、政府官员</li>
+                <li>市场数据采集与GIS数据整理</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">阶段三：数据分析与报告撰写 (09-10月)</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>定量数据统计分析与空间建模</li>
+                <li>定性访谈资料编码与分析</li>
+                <li>研究报告初稿撰写</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="expandable">
+          <button class="expand-trigger" onclick="toggleExpand(this)">
+            <span class="expand-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></span>
+            <span class="expand-trigger-text">阶段四/五：政策建议提炼与成果提交 (11-12月)</span>
+            <span class="expand-hint">点击展开</span>
+          </button>
+          <div class="expand-content">
+            <div class="expand-content-inner">
+              <ul>
+                <li>政策工具包设计与可行性论证</li>
+                <li>规划策略建议与空间方案设计</li>
+                <li>成果汇编、评审、提交</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 20: 成果预期 ==================== -->
+    <div class="slide" data-slide="19">
+      <div class="slide-inner">
+        <div class="slide-tag">成果预期</div>
+        <div class="slide-title">研究成果预期</div>
+        <div class="slide-subtitle">三类核心成果产出</div>
+
+        <div class="cards-grid cards-3">
+          <div class="card card-accent" style="text-align:center">
+            <div style="margin-bottom:0.75rem">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="4" width="32" height="40" rx="4" stroke="var(--primary)" stroke-width="2.5"/>
+                <line x1="14" y1="14" x2="34" y2="14" stroke="var(--primary)" stroke-width="2" opacity="0.5"/>
+                <line x1="14" y1="20" x2="30" y2="20" stroke="var(--primary)" stroke-width="2" opacity="0.5"/>
+                <line x1="14" y1="26" x2="34" y2="26" stroke="var(--primary)" stroke-width="2" opacity="0.5"/>
+                <line x1="14" y1="32" x2="26" y2="32" stroke="var(--primary)" stroke-width="2" opacity="0.5"/>
+              </svg>
+            </div>
+            <h4 style="color:var(--primary)">主报告</h4>
+            <p>北京住房发展战略思考与规划响应研究完整报告，涵盖需求分析、困境诊断、干预路径</p>
+          </div>
+          <div class="card card-gold" style="text-align:center">
+            <div style="margin-bottom:0.75rem">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="8" width="28" height="36" rx="4" stroke="var(--accent)" stroke-width="2.5"/>
+                <rect x="16" y="4" width="28" height="36" rx="4" stroke="var(--accent)" stroke-width="2.5" fill="var(--bg)"/>
+                <line x1="22" y1="14" x2="38" y2="14" stroke="var(--accent)" stroke-width="2" opacity="0.5"/>
+                <line x1="22" y1="20" x2="36" y2="20" stroke="var(--accent)" stroke-width="2" opacity="0.5"/>
+                <line x1="22" y1="26" x2="38" y2="26" stroke="var(--accent)" stroke-width="2" opacity="0.5"/>
+              </svg>
+            </div>
+            <h4 style="color:var(--accent)">专报 / 政策建议</h4>
+            <p>面向决策者的专题报告和政策工具包，可直接转化为施政参考</p>
+          </div>
+          <div class="card card-success" style="text-align:center">
+            <div style="margin-bottom:0.75rem">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="4" width="40" height="40" rx="6" stroke="var(--success)" stroke-width="2.5"/>
+                <circle cx="18" cy="28" r="6" stroke="var(--success)" stroke-width="2" opacity="0.5"/>
+                <circle cx="32" cy="18" r="4" stroke="var(--success)" stroke-width="2" opacity="0.5"/>
+                <path d="M14 14l20 20" stroke="var(--success)" stroke-width="1.5" opacity="0.3"/>
+              </svg>
+            </div>
+            <h4 style="color:var(--success)">空间可视化数据产品</h4>
+            <p>交互式数据分析平台，集成人口、住房、市场、空间多维数据</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 21: 专家阵容 ==================== -->
+    <div class="slide" data-slide="20">
+      <div class="slide-inner">
+        <div class="slide-tag">专家阵容</div>
+        <div class="slide-title">开题评审专家</div>
+        <div class="slide-subtitle">跨领域覆盖：宏观经济、住房政策、市场研究、土地市场、保障房、长租公寓</div>
+
+        <div class="cards-grid cards-3">
+          <div class="expert-card">
+            <div class="expert-name">刘 琳</div>
+            <div class="expert-role">国家发改委宏观经济研究院投资所 所长</div>
+            <span class="expert-field">宏观经济</span>
+          </div>
+          <div class="expert-card">
+            <div class="expert-name">易成栋</div>
+            <div class="expert-role">中央财经大学管理科学与工程学院 教授</div>
+            <span class="expert-field">住房政策</span>
+          </div>
+          <div class="expert-card">
+            <div class="expert-name">高 原</div>
+            <div class="expert-role">北京链家研究院 院长</div>
+            <span class="expert-field">市场研究</span>
+          </div>
+          <div class="expert-card">
+            <div class="expert-name">张 凯</div>
+            <div class="expert-role">中指研究院土地市场研究负责人（博士）</div>
+            <span class="expert-field">土地市场</span>
+          </div>
+          <div class="expert-card">
+            <div class="expert-name">李英健</div>
+            <div class="expert-role">北京市保障房投资中心投资管理部 部长</div>
+            <span class="expert-field">保障房</span>
+          </div>
+          <div class="expert-card">
+            <div class="expert-name">李 越</div>
+            <div class="expert-role">华润置地长租公寓事业部北京业务部 投资负责人</div>
+            <span class="expert-field">长租公寓</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SLIDE 22: 致谢 ==================== -->
+    <div class="slide" data-slide="21">
+      <div class="slide-inner ending-wrapper">
+        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="5" y="15" width="50" height="35" rx="6" stroke="var(--primary)" stroke-width="2.5"/>
+          <path d="M5 20l25 18 25-18" stroke="var(--primary)" stroke-width="2.5" fill="none"/>
+          <circle cx="30" cy="10" r="6" stroke="var(--accent)" stroke-width="2"/>
+          <line x1="30" y1="4" x2="30" y2="2" stroke="var(--accent)" stroke-width="2"/>
+          <line x1="24" y1="6" x2="22" y2="4" stroke="var(--accent)" stroke-width="1.5"/>
+          <line x1="36" y1="6" x2="38" y2="4" stroke="var(--accent)" stroke-width="1.5"/>
+        </svg>
+        <div class="ending-title">感谢聆听</div>
+        <div class="ending-sub">
+          本研究将以"置换链条梗阻"为切入口，揭示存量时代北京住房市场的结构性困境，探索以老旧住区更新为战略支点激活市场循环的干预路径，为规划决策提供科学依据。
+        </div>
+        <div style="display:flex;gap:0.5rem;margin-top:1rem">
+          <span class="badge badge-primary">需求识别</span>
+          <span class="badge badge-warning">困境诊断</span>
+          <span class="badge badge-accent">更新干预</span>
+          <span class="badge badge-success">规划响应</span>
+        </div>
+        <div class="cover-org" style="margin-top:1.5rem">北京市城市规划设计研究院<br>2026年4月</div>
+      </div>
+    </div>
+
+  </div><!-- /slides-container -->
+
+  <!-- ===== BOTTOM NAV ===== -->
+  <div class="nav-bar">
+    <button class="nav-btn" onclick="prevSlide()" aria-label="上一页">
+      <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <div class="nav-timeline" id="navTimeline"></div>
+    <div class="nav-info">
+      <span class="nav-page" id="navPage">1 / 22</span>
+    </div>
+    <button class="nav-btn" onclick="nextSlide()" aria-label="下一页">
+      <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="切换主题">
+      <svg id="themeIcon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </div>
+</div>
+
+<script>
+(function(){
+  const TOTAL = 22;
+  let current = 0;
+  let visited = new Set([0]);
+  const slides = document.querySelectorAll('.slide');
+  const navTimeline = document.getElementById('navTimeline');
+  const navPage = document.getElementById('navPage');
+
+  // Build timeline dots
+  for(let i=0;i<TOTAL;i++){
+    const dot = document.createElement('div');
+    dot.className = 'nav-dot' + (i===0?' active':'');
+    dot.title = '第'+(i+1)+'页';
+    dot.addEventListener('click',()=>goSlide(i));
+    navTimeline.appendChild(dot);
+  }
+
+  function updateSlides(){
+    slides.forEach((s,i)=>{
+      s.classList.remove('active','prev');
+      if(i===current) s.classList.add('active');
+      else if(i<current) s.classList.add('prev');
+    });
+    // Reset scroll position
+    slides[current].scrollTop = 0;
+    // Update dots
+    const dots = navTimeline.querySelectorAll('.nav-dot');
+    dots.forEach((d,i)=>{
+      d.classList.remove('active','visited');
+      if(i===current) d.classList.add('active');
+      else if(visited.has(i)) d.classList.add('visited');
+    });
+    navPage.textContent = (current+1)+' / '+TOTAL;
+    // Scroll timeline to show active dot
+    const activeDot = dots[current];
+    if(activeDot){
+      activeDot.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+    }
+  }
+
+  window.goSlide = function(n){
+    if(n<0||n>=TOTAL||n===current) return;
+    current = n;
+    visited.add(n);
+    updateSlides();
+  };
+
+  window.nextSlide = function(){
+    if(current<TOTAL-1) goSlide(current+1);
+  };
+
+  window.prevSlide = function(){
+    if(current>0) goSlide(current-1);
+  };
+
+  // Keyboard
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='ArrowDown'||e.key===' ') {e.preventDefault();nextSlide();}
+    if(e.key==='ArrowLeft'||e.key==='ArrowUp') {e.preventDefault();prevSlide();}
+    if(e.key==='Home') {e.preventDefault();goSlide(0);}
+    if(e.key==='End') {e.preventDefault();goSlide(TOTAL-1);}
+  });
+
+  // Touch swipe
+  let touchStartX=0,touchStartY=0;
+  document.addEventListener('touchstart',function(e){
+    touchStartX=e.changedTouches[0].screenX;
+    touchStartY=e.changedTouches[0].screenY;
+  },{passive:true});
+  document.addEventListener('touchend',function(e){
+    const dx=e.changedTouches[0].screenX-touchStartX;
+    const dy=e.changedTouches[0].screenY-touchStartY;
+    if(Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)>50){
+      if(dx<0) nextSlide(); else prevSlide();
+    }
+  },{passive:true});
+
+  // Expandable toggle
+  window.toggleExpand = function(btn){
+    const exp = btn.closest('.expandable');
+    const content = exp.querySelector('.expand-content');
+    if(exp.classList.contains('open')){
+      content.style.maxHeight = '0';
+      exp.classList.remove('open');
+    } else {
+      content.style.maxHeight = content.scrollHeight + 'px';
+      exp.classList.add('open');
+    }
+  };
+
+  // iframe toggle
+  window.toggleIframe = function(header){
+    const card = header.closest('.iframe-card');
+    const body = card.querySelector('.iframe-card-body');
+    if(card.classList.contains('open')){
+      body.style.maxHeight = '0';
+      card.classList.remove('open');
+      // Remove iframe to save resources
+      body.innerHTML = '';
+    } else {
+      const src = body.dataset.src;
+      body.innerHTML = '<div class="iframe-card-loading">加载中...</div>';
+      body.style.maxHeight = '460px';
+      card.classList.add('open');
+      // Load iframe after animation
+      setTimeout(()=>{
+        body.innerHTML = '<iframe src="'+src+'" loading="lazy" sandbox="allow-scripts allow-same-origin allow-popups" title="专题研究"></iframe>';
+      }, 300);
+    }
+  };
+
+  // Theme toggle
+  let theme = 'dark';
+  window.toggleTheme = function(){
+    theme = theme==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme', theme);
+    document.getElementById('themeIcon').innerHTML = theme==='dark'
+      ? '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>'
+      : '<circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>';
+  };
+
+  updateSlides();
+})();
+</script>
+</body>
+</html>
